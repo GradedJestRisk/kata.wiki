@@ -9,6 +9,7 @@ Steps:
 ** begin putting it under an automatic test harness
 ** then refactoring 
 * when you finish your refactoring, introduce your changes
+* consider putting a git pre-commit hook that will run the tests (just in case)
 
 [ http://wiki.c2.com/?WorkingEffectivelyWithLegacyCode More on this with Michael Feathers]
 

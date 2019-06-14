@@ -10,6 +10,8 @@ Steps:
 ** then refactoring 
 * when you finish your refactoring, introduce your changes
 
+[ http://wiki.c2.com/?WorkingEffectivelyWithLegacyCode More on this with Michael Feathers]
+
 
 = Gilded Rose =
 [https://github.com/emilybache/GildedRose-Refactoring-Kata/blob/master/js-jasmine/src/gilded_rose.js source to refactor here]

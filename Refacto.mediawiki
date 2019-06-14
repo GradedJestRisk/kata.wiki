@@ -1,3 +1,16 @@
+= Basics =
+Steps:
+* before try to add new behaviour, check if it can be easily done
+* if not, consider refactoring existing codebase to 
+** do your change easily afterwards
+** understand the actual behavior and solving any contradictions between existing and new business rules
+* to refactor an existing codebase and not causing regressions, you need to test after each change
+* the easiest way is to 
+** begin putting it under an automatic test harness
+** then refactoring 
+* when you finish your refactoring, introduce your changes
+
+
 = Gilded Rose =
 [https://github.com/emilybache/GildedRose-Refactoring-Kata/blob/master/js-jasmine/src/gilded_rose.js source to refactor here]
 

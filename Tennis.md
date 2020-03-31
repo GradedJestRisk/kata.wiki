@@ -1,5 +1,14 @@
 [Wikipedia](https://en.wikipedia.org/wiki/Tennis#Scoring)
 
+TLDR
+========
+Game = Collection of balls Individual threshold: 4 points Gap threshold: 2 points
+
+Set = Collection of games Individual threshold: 6 points Gap threshold: 2 points, except on 7-6 where gap is 1 point
+
+Match = Collection of set Best of three sets
+
+
 Glossary
 ========
 List:

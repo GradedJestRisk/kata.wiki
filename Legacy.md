@@ -1,3 +1,0 @@
-List:
-* https://github.com/sandromancuso/trip-service-kata
-*

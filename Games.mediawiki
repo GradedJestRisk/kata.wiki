@@ -1,11 +1,11 @@
 = Sports =
 
-== Bowling ==
-[https://en.wikipedia.org/wiki/Ten-pin_bowling#Scoring Scoring rules]
+List:
+* Bowling [https://en.wikipedia.org/wiki/Ten-pin_bowling#Scoring Scoring rules]
+* Tennis [https://github.com/GradedJestRisk/kata/wiki/Tennis Tennis]
 
 = Cards =
-
-[ https://en.wikipedia.org/wiki/Glossary_of_card_game_terms Business glossary]
+[https://en.wikipedia.org/wiki/Glossary_of_card_game_terms Business glossary]
 
 == BlackJack ==
-[ https://en.wikipedia.org/wiki/Glossary_of_blackjack_terms Business glossary]
+[https://en.wikipedia.org/wiki/Glossary_of_blackjack_terms Business glossary]

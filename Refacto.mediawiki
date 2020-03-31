@@ -11,8 +11,21 @@ Steps:
 * when you finish your refactoring, introduce your changes
 * consider putting a git pre-commit hook that will run the tests (just in case)
 
+Baby steps on these kata:
+* is there any test ? 
+** if so, run them
+** run coverage and mutation tests
+** run tests to cover missing part
+* no tests at all, do characterization test
+** write assertion on output, assert it wil be false
+** run test
+** replace the expected output by test actual result
+* break dependencies
+
 [ http://wiki.c2.com/?WorkingEffectivelyWithLegacyCode More on this with Michael Feathers]
 
+= Trip service =
+[https://github.com/sandromancuso/trip-service-kata GitHub]
 
 = Gilded Rose =
 [https://github.com/emilybache/GildedRose-Refactoring-Kata/blob/master/js-jasmine/src/gilded_rose.js source to refactor here]
